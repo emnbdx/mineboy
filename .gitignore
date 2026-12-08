@@ -1,0 +1,12 @@
+tools/
+*.map
+*.noi
+*.ihx
+*.lst
+*.sym
+*.asm
+*.cdb
+*.adb
+*.rst
+*.rel
+*.lk
